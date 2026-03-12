@@ -1,0 +1,18 @@
+.env
+.venv
+__pycache__/
+*.pyc
+.gemini/
+.agent/
+brain/
+.vercel
+.env*.local
+node_modules/
+venv/Lib/site-packages/six.py
+E:\data\venv\Lib/site-packages/six.py
+venv/Lib/site-packages/six-1.16.0-py2.py3.egg-info
+venv/Lib/site-packages/six-1.16.0-py2.py3.egg-info/
+venv/Lib/site-packages/six-1.16.0-py2.py                3.egg-info/six-1.16.0-py2.py3.egg-info
+venv/Lib/site-packages/six-1.16.0-py2.py    3.egg-info/six-1.16.0-py2.py3.egg-info/PKG-INFO
+venv/Lib/site-packages/six-1.16.    0-py2.py3.egg-info/six-1.16.0-py2.py3.egg-info/PKG-INFO
+venv/Lib/site-packages/six-1.16.0-py2.py        3.egg-info/six-1.16.0-py2.py3.egg-info/RECORD    
